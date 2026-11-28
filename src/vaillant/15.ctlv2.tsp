@@ -628,7 +628,19 @@ namespace _720 {
     @step(1)
     value: calibrationv;
   }
+  /** manual cooling start date */
+  @inherit(r_1, w_1)
+  @ext(0xda, 0)
+  model ManualCoolingStartDate {
+    value: date;
+  }
 
+  /** manual cooling end date */
+  @inherit(r_1, w_1)
+  @ext(0xdb, 0)
+  model ManualCoolingEndDate {
+    value: date;
+  }
   /** holiday/absence start date */
   @inherit(r_1, w_1)
   @ext(0xf2, 0)
